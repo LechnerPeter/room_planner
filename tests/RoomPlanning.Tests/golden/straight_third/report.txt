@@ -1,0 +1,12 @@
+report whole=24 cut=32 toBuy=56 smallCuts=9 laid=102683.99#47C88DFF bought=138320#48071400
+  type 0: whole=24 cut=32 small=9 laid=102683.99#47C88DFF toBuy=56 area=2470#451A6000
+skirting walls=1320#44A50000 length=1320#44A50000 boards=7 inside=4 outside=0
+summary Straight planks floor=104000#47CB2000 tooMany=False smallCuts=9 skirting=1320#44A50000 boards=7 boardLength=240#43700000
+  line straight|0|19 × 130 cm|oak id=plank tile=Plank shape=rectangle size=19 × 130 cm sizeText=19 × 130 cm material=Oak species=oak color=d6ab70 each=2470#451A6000 toBuy=56
+  shop Straight planks straight|0|19 × 130 cm|oak buy=112 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=14 length=2640#45250000 rooms=Golden/Second
+  together Oak plank, 19 × 130 cm x112
+  together Skirting boards, 240 cm x14
+  geometry 0 sides=[129.99998#4301FFFF 19#41980000 129.99998#4301FFFF 19#41980000] angles=[90#42B40000 90#42B40000 90#42B40000 90#42B40000]
+score smallCuts=9 ruleBreakers=0 toBuy=56 thinnest=0.15587045#3E1F9C81
+score(rules) smallCuts=9 ruleBreakers=0 toBuy=56 thinnest=0.15587045#3E1F9C81

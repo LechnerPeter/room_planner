@@ -1,0 +1,17 @@
+report whole=189 cut=79 toBuy=268 smallCuts=52 laid=69299.97#478759FC bought=89040.625#47ADE850
+  type 0: whole=73 cut=40 small=14 laid=35471.375#470A8F60 toBuy=113 area=400#43C80000
+  type 1: whole=116 cut=39 small=38 laid=33828.598#47042499 toBuy=155 area=282.8427#438D6BDE
+skirting walls=1080#44870000 length=1080#44870000 boards=5 inside=4 outside=0
+summary Ammann-Beenker floor=69300#47875A00 tooMany=False smallCuts=52 skirting=1080#44870000 boards=5 boardLength=240#43700000
+  line ammann_beenker|0|20 cm sides|oak id=square tile=Square shape=square size=20 cm sides sizeText=20 cm sides material=Oak species=oak color=d6ab70 each=400#43C80000 toBuy=113
+  line ammann_beenker|1|20 cm sides|walnut id=rhombus tile=Rhombus (45°) shape=rhombus size=20 cm sides sizeText=20 cm sides material=Walnut species=walnut color=61402b each=282.8427#438D6BDE toBuy=155
+  shop Ammann-Beenker ammann_beenker|0|20 cm sides|oak buy=226 length=0#00000000 rooms=Golden/Second
+  shop Ammann-Beenker ammann_beenker|1|20 cm sides|walnut buy=310 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=2160#45070000 rooms=Golden/Second
+  together Oak square, 20 cm sides x226
+  together Walnut rhombus (45°), 20 cm sides x310
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[20#41A00000 20#41A00000 20#41A00000 20#41A00000] angles=[90#42B40000 90#42B40000 90#42B40000 90#42B40000]
+  geometry 1 sides=[20#41A00000 20#41A00000 20#41A00000 20#41A00000] angles=[45.000004#42340001 135#43070000 45.000004#42340001 135#43070000]
+score smallCuts=52 ruleBreakers=0 toBuy=268 thinnest=3.8296548E-05#3820A09B
+score(rules) smallCuts=52 ruleBreakers=0 toBuy=268 thinnest=3.8296548E-05#3820A09B

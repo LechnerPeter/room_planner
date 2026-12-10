@@ -1,0 +1,17 @@
+report whole=78 cut=78 toBuy=156 smallCuts=2 laid=68438.56#4785AB48 bought=93600#47B6D000
+  type 0: whole=14 cut=6 small=0 laid=9852#4619F000 toBuy=20 area=600#44160000
+  type 1: whole=64 cut=72 small=2 laid=58586.562#4764DA90 toBuy=136 area=600#44160000
+skirting walls=1080#44870000 length=1080#44870000 boards=5 inside=4 outside=0
+summary Ladder floor=69300#47875A00 tooMany=False smallCuts=2 skirting=1080#44870000 boards=5 boardLength=240#43700000
+  line ladder|0|10 × 60 cm|oak id=rail tile=Rail plank shape=rectangle size=10 × 60 cm sizeText=10 × 60 cm material=Oak species=oak color=d6ab70 each=600#44160000 toBuy=20
+  line ladder|1|10 × 60 cm|walnut id=rung tile=Rung plank shape=rectangle size=10 × 60 cm sizeText=10 × 60 cm material=Walnut species=walnut color=61402b each=600#44160000 toBuy=136
+  shop Ladder ladder|0|10 × 60 cm|oak buy=40 length=0#00000000 rooms=Golden/Second
+  shop Ladder ladder|1|10 × 60 cm|walnut buy=272 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=2160#45070000 rooms=Golden/Second
+  together Oak rail plank, 10 × 60 cm x40
+  together Walnut rung plank, 10 × 60 cm x272
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[60#42700000 10#41200000 60#42700000 10#41200000] angles=[90#42B40000 90#42B40000 90#42B40000 90#42B40000]
+  geometry 1 sides=[60#42700000 10#41200000 60#42700000 10#41200000] angles=[90#42B40000 90#42B40000 90.00001#42B40001 90#42B40000]
+score smallCuts=2 ruleBreakers=0 toBuy=156 thinnest=0.16939986#3E2D7728
+score(rules) smallCuts=2 ruleBreakers=0 toBuy=156 thinnest=0.16939986#3E2D7728

@@ -1,0 +1,3 @@
+# Golden files are compared byte for byte: keep their line endings as recorded.
+tests/RoomPlanning.Tests/golden/** -text
+tests/Tilings.Tests/golden/** -text

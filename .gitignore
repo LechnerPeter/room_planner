@@ -1,0 +1,10 @@
+bin/
+obj/
+.godot/
+build/*
+*.exe
+*.pck
+*.user
+.vs/
+.vscode/
+out/

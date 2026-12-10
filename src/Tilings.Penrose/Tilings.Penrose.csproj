@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Tilings.Penrose</RootNamespace>
+    <PackageId>Tilings.Penrose</PackageId>
+    <Version>1.0.0</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>Penrose P3 rhombus tiling generator with matching-rule orientation, arcs and repair.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Tilings.Core/Tilings.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

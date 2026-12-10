@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>RoomPlanning.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <!-- The golden files come from Godot 4.7, whose host runs the newest .NET installed (9.x);
+         MathF.SinCos differs in the last bits between 8.0 and 9.0 (see RuntimeProbe). -->
+    <RollForward>LatestMajor</RollForward>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tilings.Core/Tilings.Core.csproj" />
+    <ProjectReference Include="../../src/Tilings.Penrose/Tilings.Penrose.csproj" />
+    <ProjectReference Include="../../src/RoomPlanning/RoomPlanning.csproj" />
+  </ItemGroup>
+</Project>

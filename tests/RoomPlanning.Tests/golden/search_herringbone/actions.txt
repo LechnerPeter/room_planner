@@ -1,0 +1,3 @@
+search search places=217 moved=True from=(0#00000000,0#00000000) best=(-46.666664#C23AAAAA,-42.22222#C228E38E)
+  fromScore=smallCuts=8 ruleBreakers=0 toBuy=66 thinnest=0.009841321#3C213D7E
+  toScore=smallCuts=5 ruleBreakers=0 toBuy=64 thinnest=0.04653283#3D3E9935

@@ -1,0 +1,17 @@
+report whole=188 cut=87 toBuy=275 smallCuts=34 laid=69300.05#47875A06 bought=85870.9#47A7B773
+  type 0: whole=118 cut=49 small=18 laid=49968.984#474330FC toBuy=167 area=367.36578#43B7AED2
+  type 1: whole=70 cut=38 small=16 laid=19331.066#46970622 toBuy=108 area=227.04454#43630B67
+skirting walls=1080#44870000 length=1080#44870000 boards=5 inside=4 outside=0
+summary Penrose kites and darts floor=69300#47875A00 tooMany=False smallCuts=34 skirting=1080#44870000 boards=5 boardLength=240#43700000
+  line kites_darts|0|25 cm long sides|oak id=kite tile=Kite shape=kite size=25 cm long sides sizeText=25 cm long sides material=Oak species=oak color=d6ab70 each=367.36578#43B7AED2 toBuy=167
+  line kites_darts|1|25 cm long sides|walnut id=dart tile=Dart shape=dart (an arrowhead: a quadrilateral with one inward corner) size=25 cm long sides sizeText=25 cm long sides material=Walnut species=walnut color=61402b each=227.04454#43630B67 toBuy=108
+  shop Penrose kites and darts kites_darts|0|25 cm long sides|oak buy=334 length=0#00000000 rooms=Golden/Second
+  shop Penrose kites and darts kites_darts|1|25 cm long sides|walnut buy=216 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=2160#45070000 rooms=Golden/Second
+  together Oak kite, 25 cm long sides x334
+  together Walnut dart, 25 cm long sides x216
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[25.000006#41C80003 15.450851#417736B0 15.450852#417736B1 25#41C80000] angles=[72.00001#42900001 72#42900000 144#43100000 72.000015#42900002]
+  geometry 1 sides=[25#41C80000 15.45085#417736AE 15.450847#417736AB 25.000002#41C80001] angles=[71.99999#428FFFFF 36#42100000 216.00003#43580002 35.99999#420FFFFD]
+score smallCuts=34 ruleBreakers=0 toBuy=275 thinnest=0.0030156344#3B45A1F3
+score(rules) smallCuts=34 ruleBreakers=0 toBuy=275 thinnest=0.0030156344#3B45A1F3

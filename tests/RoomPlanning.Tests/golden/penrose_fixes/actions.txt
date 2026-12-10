@@ -1,0 +1,14 @@
+turn:60 -> True
+turn:61 -> True
+turn:80 -> True
+turn:81 -> True
+turn:100 -> True
+rotate:120 -> True
+rotate:140 -> True
+rotate:160 -> False
+rotate:180 -> False
+pass:flipTiles -> 5
+pass:flipStars -> 0
+pass:rotateCircles -> 2
+undo -> True
+turn:200 -> True

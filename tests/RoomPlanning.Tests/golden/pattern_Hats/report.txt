@@ -1,0 +1,17 @@
+report whole=112 cut=59 toBuy=171 smallCuts=21 laid=69300.05#47875A06 bought=85300.04#47A69A05
+  type 0: whole=98 cut=51 small=19 laid=59979.355#476A4B5B toBuy=149 area=498.83063#43F96A52
+  type 1: whole=14 cut=8 small=2 laid=9320.692#4611A2C5 toBuy=22 area=498.83063#43F96A52
+skirting walls=1080#44870000 length=1080#44870000 boards=5 inside=4 outside=0
+summary Einstein hats floor=69300#47875A00 tooMany=False smallCuts=21 skirting=1080#44870000 boards=5 boardLength=240#43700000
+  line hats|0|6 cm short sides|oak id=hat tile=Hat shape=hat (13 sides) size=6 cm short sides sizeText=6 cm short sides material=Oak species=oak color=d6ab70 each=498.83063#43F96A52 toBuy=149
+  line hats|1|6 cm short sides|walnut id=mirrored_hat tile=Mirrored hat shape=hat (13 sides), mirror image size=6 cm short sides sizeText=6 cm short sides material=Walnut species=walnut color=61402b each=498.83063#43F96A52 toBuy=22
+  shop Einstein hats hats|0|6 cm short sides|oak buy=298 length=0#00000000 rooms=Golden/Second
+  shop Einstein hats hats|1|6 cm short sides|walnut buy=44 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=2160#45070000 rooms=Golden/Second
+  together Oak hat, 6 cm short sides x298
+  together Walnut mirrored hat, 6 cm short sides x44
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[12#41400000 5.9999995#40BFFFFF 10.392304#412646E1 10.392303#412646E0 6#40C00000 5.9999995#40BFFFFF 10.392304#412646E1 10.392303#412646E0 6#40C00000 5.9999995#40BFFFFF 10.392304#412646E1 10.392304#412646E1 5.9999995#40BFFFFF] angles=[120.00001#42F00001 120.00001#42F00001 90#42B40000 240.00002#43700001 90#42B40000 240.00002#43700001 90.00001#42B40001 120.00001#42F00001 270#43870000 120.00001#42F00001 90#42B40000 120.00001#42F00001 270#43870000]
+  geometry 1 sides=[12#41400000 5.9999995#40BFFFFF 10.392306#412646E3 10.392302#412646DE 6#40C00000 6#40C00000 10.392303#412646E0 10.392305#412646E2 6#40C00000 6#40C00000 10.392306#412646E3 10.392304#412646E1 6#40C00000] angles=[120.00001#42F00001 119.99999#42EFFFFF 270#43870000 120.00001#42F00001 90.000015#42B40002 120.00001#42F00001 270#43870000 120.00001#42F00001 89.99998#42B3FFFD 240.00006#43700004 89.999985#42B3FFFE 240.00002#43700001 90#42B40000]
+score smallCuts=21 ruleBreakers=0 toBuy=171 thinnest=0.013624893#3C5F3AF1
+score(rules) smallCuts=21 ruleBreakers=0 toBuy=171 thinnest=0.013624893#3C5F3AF1

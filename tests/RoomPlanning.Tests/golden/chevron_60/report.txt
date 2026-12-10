@@ -1,0 +1,17 @@
+report whole=100 cut=88 toBuy=188 smallCuts=68 laid=69300#47875A00 bought=112800#47DC5000
+  type 0: whole=50 cut=44 small=34 laid=34650.008#47075A02 toBuy=94 area=600#44160000
+  type 1: whole=50 cut=44 small=34 laid=34649.996#470759FF toBuy=94 area=600#44160000
+skirting walls=1080#44870000 length=1080#44870000 boards=5 inside=4 outside=0
+summary Chevron floor=69300#47875A00 tooMany=False smallCuts=68 skirting=1080#44870000 boards=5 boardLength=240#43700000
+  line chevron|0|10 cm wide, 60 cm long sides, ends cut at 60°|oak id=plank_a tile=Plank A shape=parallelogram size=10 cm wide, 60 cm long sides, ends cut at 60° sizeText=10 cm wide, 60 cm long sides, ends cut at 60° material=Oak species=oak color=d6ab70 each=600#44160000 toBuy=94
+  line chevron|1|10 cm wide, 60 cm long sides, ends cut at 60°|walnut id=plank_b tile=Plank B shape=parallelogram, the mirror image of plank A size=10 cm wide, 60 cm long sides, ends cut at 60° sizeText=10 cm wide, 60 cm long sides, ends cut at 60° material=Walnut species=walnut color=61402b each=600#44160000 toBuy=94
+  shop Chevron chevron|0|10 cm wide, 60 cm long sides, ends cut at 60°|oak buy=188 length=0#00000000 rooms=Golden/Second
+  shop Chevron chevron|1|10 cm wide, 60 cm long sides, ends cut at 60°|walnut buy=188 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=2160#45070000 rooms=Golden/Second
+  together Oak plank a, 10 cm wide, 60 cm long sides, ends cut at 60° x188
+  together Walnut plank b, 10 cm wide, 60 cm long sides, ends cut at 60° x188
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[60#42700000 11.547009#4138C08D 60.000004#42700001 11.547012#4138C090] angles=[120.00001#42F00001 60.000015#42700004 119.99999#42EFFFFF 60.000004#42700001]
+  geometry 1 sides=[59.999992#426FFFFE 11.54701#4138C08E 59.999992#426FFFFE 11.547012#4138C090] angles=[60.000004#42700001 120.00001#42F00001 60.000004#42700001 120.00001#42F00001]
+score smallCuts=68 ruleBreakers=0 toBuy=188 thinnest=0.00544046#3BB245E3
+score(rules) smallCuts=68 ruleBreakers=0 toBuy=188 thinnest=0.00544046#3BB245E3

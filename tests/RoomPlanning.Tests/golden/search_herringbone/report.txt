@@ -1,0 +1,17 @@
+report whole=19 cut=45 toBuy=64 smallCuts=5 laid=24381.004#46BE7A02 bought=38400#47160000
+  type 0: whole=9 cut=24 small=4 laid=12816.495#464841FB toBuy=33 area=600#44160000
+  type 1: whole=10 cut=21 small=1 laid=11564.509#4634B209 toBuy=31 area=600#44160000
+skirting walls=640#44200000 length=640#44200000 boards=3 inside=4 outside=0
+summary Herringbone floor=24700#46C0F800 tooMany=False smallCuts=5 skirting=640#44200000 boards=3 boardLength=240#43700000
+  line herringbone|0|10 × 60 cm|oak id=plank_a tile=Plank A shape=rectangle size=10 × 60 cm sizeText=10 × 60 cm material=Oak species=oak color=d6ab70 each=600#44160000 toBuy=33
+  line herringbone|1|10 × 60 cm|walnut id=plank_b tile=Plank B shape=rectangle size=10 × 60 cm sizeText=10 × 60 cm material=Walnut species=walnut color=61402b each=600#44160000 toBuy=31
+  shop Herringbone herringbone|0|10 × 60 cm|oak buy=66 length=0#00000000 rooms=Golden/Second
+  shop Herringbone herringbone|1|10 × 60 cm|walnut buy=62 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=6 length=1280#44A00000 rooms=Golden/Second
+  together Oak plank a, 10 × 60 cm x66
+  together Walnut plank b, 10 × 60 cm x62
+  together Skirting boards, 240 cm x6
+  geometry 0 sides=[60.000004#42700001 9.999998#411FFFFE 60#42700000 10.000006#41200006] angles=[89.99997#42B3FFFC 90.00003#42B40004 89.99999#42B3FFFF 90.00004#42B40005]
+  geometry 1 sides=[60.000004#42700001 10.000002#41200002 60#42700000 9.999994#411FFFFA] angles=[89.99998#42B3FFFD 90#42B40000 90#42B40000 90.00004#42B40005]
+score smallCuts=5 ruleBreakers=0 toBuy=64 thinnest=0.04653283#3D3E9935
+score(rules) smallCuts=5 ruleBreakers=0 toBuy=64 thinnest=0.04653283#3D3E9935

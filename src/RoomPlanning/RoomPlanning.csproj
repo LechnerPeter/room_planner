@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>RoomPlanning</RootNamespace>
+    <PackageId>RoomPlanning</PackageId>
+    <Version>1.0.0</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>Room and floor planning without a game engine: floor patterns (Penrose rhombi, kites and darts, Ammann-Beenker, hats, parquet lays), laying them in a room outline, tile counts, skirting, position search and a JSON and Markdown shopping export.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The same Clipper2 that Godot bundles in 4.7 (Geometry2D's polygon clipping and offsetting). -->
+    <PackageReference Include="Clipper2" Version="1.5.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Tilings.Core/Tilings.Core.csproj" />
+    <ProjectReference Include="../Tilings.Penrose/Tilings.Penrose.csproj" />
+    <ProjectReference Include="../Tilings.Einstein/Tilings.Einstein.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

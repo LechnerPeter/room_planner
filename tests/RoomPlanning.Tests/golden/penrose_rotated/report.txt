@@ -1,0 +1,17 @@
+report whole=161 cut=80 toBuy=241 smallCuts=26 laid=65480.938#477FC8F0 bought=78894.7#479A175A
+  type 0: whole=101 cut=52 small=17 laid=47575.195#4739D732 toBuy=153 area=380.4226#43BE3618
+  type 1: whole=60 cut=28 small=9 laid=17905.744#468BE37D toBuy=88 area=235.1141#436B1D36
+skirting walls=1040#44820000 length=950#446D8000 boards=5 inside=4 outside=0
+summary Penrose rhombi floor=66000#4780E800 tooMany=False smallCuts=26 skirting=950#446D8000 boards=5 boardLength=240#43700000
+  line penrose_rhombs|0|20 cm edges|oak id=thick tile=Thick rhombus shape=rhombus size=20 cm edges sizeText=20 cm edges material=Oak species=oak color=d6ab70 each=380.4226#43BE3618 toBuy=153
+  line penrose_rhombs|1|20 cm edges|walnut id=thin tile=Thin rhombus shape=rhombus size=20 cm edges sizeText=20 cm edges material=Walnut species=walnut color=61402b each=235.1141#436B1D36 toBuy=88
+  shop Penrose rhombi penrose_rhombs|0|20 cm edges|oak buy=306 length=0#00000000 rooms=Golden/Second
+  shop Penrose rhombi penrose_rhombs|1|20 cm edges|walnut buy=176 length=0#00000000 rooms=Golden/Second
+  shop  skirting buy=10 length=1900#44ED8000 rooms=Golden/Second
+  together Oak thick rhombus, 20 cm edges x306
+  together Walnut thin rhombus, 20 cm edges x176
+  together Skirting boards, 240 cm x10
+  geometry 0 sides=[20#41A00000 19.999985#419FFFF8 20#41A00000 19.999985#419FFFF8] angles=[72.00002#42900003 107.999985#42D7FFFE 72.00002#42900003 107.999985#42D7FFFE]
+  geometry 1 sides=[19.999985#419FFFF8 20#41A00000 19.999985#419FFFF8 20#41A00000] angles=[35.99993#420FFFEE 144.00008#43100005 35.99993#420FFFEE 144.00008#43100005]
+score smallCuts=26 ruleBreakers=0 toBuy=241 thinnest=0.00033701377#39B0B139
+score(rules) smallCuts=26 ruleBreakers=0 toBuy=241 thinnest=0.00033701377#39B0B139

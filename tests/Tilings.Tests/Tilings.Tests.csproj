@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Tilings.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tilings.Core/Tilings.Core.csproj" />
+    <ProjectReference Include="../../src/Tilings.Penrose/Tilings.Penrose.csproj" />
+    <ProjectReference Include="../../src/Tilings.Einstein/Tilings.Einstein.csproj" />
+    <ProjectReference Include="../../src/RoomPlanning/RoomPlanning.csproj" />
+  </ItemGroup>
+</Project>
